@@ -1,1 +1,1 @@
-hello
+Linear algebra: vectors, matrices, eigenvalues.
